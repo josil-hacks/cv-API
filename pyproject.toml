@@ -1,0 +1,22 @@
+[project]
+name = "cv-api"
+version = "0.1.0"
+description = "CV download API with Discord webhooks and Prometheus metrics"
+readme = "README.md"
+authors = [
+    { name = "John Silvell", email = "josil@MacBook-Pro.local" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.168.1",
+    "httpx>=0.29.0",
+    "prometheus-client>=0.26.0",
+    "uvicorn>=0.57.0",
+]
+
+[project.scripts]
+cv-api = "cv_api:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
